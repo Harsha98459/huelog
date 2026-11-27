@@ -1,0 +1,8 @@
+atlas
+username  
+harshabl241_db_user
+pass
+MQzC0jBlKj8cOm08
+
+string 
+mongodb+srv://harshabl241_db_user:<db_password>@cluster0.vvfhbmp.mongodb.net/
